@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Amina BENAMAR</title>
+  <meta name="description"
+    content="Site web personnel de Amina BENAMAR, étudiant en 1re année Génie Informatique à l'IIT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Amina BENAMAR</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav aria-label="Navigation principale">
+      <ul id="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières & projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage IIT</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-head">
+      <h1>Quiz : HTML, CSS et JavaScript</h1>
+      <p>12 questions. Répondez à toutes, puis validez pour voir votre note et la correction.</p>
+    </section>
+    <section>
+      <form id="quiz-form" novalidate>
+        <fieldset class="question">
+          <legend>1. Que signifie HTML ?</legend><label><input type="radio" name="q0" value="0" required> HyperText
+            Markup Language</label><label><input type="radio" name="q0" value="1" required> High Tech Modern
+            Language</label><label><input type="radio" name="q0" value="2" required> HyperTransfer Markup
+            Link</label><label><input type="radio" name="q0" value="3" required> Home Tool Markup Language</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>2. Quelle balise sémantique représente le contenu principal d'une page ?</legend><label><input
+              type="radio" name="q1" value="0" required> &lt;div&gt;</label><label><input type="radio" name="q1"
+              value="1" required> &lt;main&gt;</label><label><input type="radio" name="q1" value="2" required>
+            &lt;section&gt;</label><label><input type="radio" name="q1" value="3" required> &lt;body&gt;</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>3. Quelle propriété CSS change la couleur du texte ?</legend><label><input type="radio" name="q2"
+              value="0" required> font-color</label><label><input type="radio" name="q2" value="1" required>
+            text-color</label><label><input type="radio" name="q2" value="2" required> color</label><label><input
+              type="radio" name="q2" value="3" required> fg-color</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>4. Quelle balise crée un lien hypertexte ?</legend><label><input type="radio" name="q3" value="0"
+              required> &lt;link&gt;</label><label><input type="radio" name="q3" value="1" required>
+            &lt;a&gt;</label><label><input type="radio" name="q3" value="2" required> &lt;href&gt;</label><label><input
+              type="radio" name="q3" value="3" required> &lt;url&gt;</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>5. Comment déclarer une variable modifiable en JavaScript moderne ?</legend><label><input type="radio"
+              name="q4" value="0" required> var x</label><label><input type="radio" name="q4" value="1" required> let
+            x</label><label><input type="radio" name="q4" value="2" required> const x</label><label><input type="radio"
+              name="q4" value="3" required> int x</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>6. Quel attribut donne une description textuelle d'une image ?</legend><label><input type="radio"
+              name="q5" value="0" required> title</label><label><input type="radio" name="q5" value="1" required>
+            src</label><label><input type="radio" name="q5" value="2" required> alt</label><label><input type="radio"
+              name="q5" value="3" required> name</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>7. Quelle unité CSS est relative à la taille de police de l'élément racine ?</legend><label><input
+              type="radio" name="q6" value="0" required> em</label><label><input type="radio" name="q6" value="1"
+              required> px</label><label><input type="radio" name="q6" value="2" required> rem</label><label><input
+              type="radio" name="q6" value="3" required> pt</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>8. Quelle méthode JavaScript sélectionne un élément par son id ?</legend><label><input type="radio"
+              name="q7" value="0" required> getElementById</label><label><input type="radio" name="q7" value="1"
+              required> querySelectorAll</label><label><input type="radio" name="q7" value="2" required>
+            getElementsByTag</label><label><input type="radio" name="q7" value="3" required> selectId</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>9. Quelle balise définit la barre de navigation ?</legend><label><input type="radio" name="q8"
+              value="0" required> &lt;menu&gt;</label><label><input type="radio" name="q8" value="1" required>
+            &lt;navbar&gt;</label><label><input type="radio" name="q8" value="2" required>
+            &lt;nav&gt;</label><label><input type="radio" name="q8" value="3" required> &lt;header&gt;</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>10. Que fait « display: flex » ?</legend><label><input type="radio" name="q9" value="0" required>
+            Masque l'élément</label><label><input type="radio" name="q9" value="1" required> Active une mise en page
+            flexible</label><label><input type="radio" name="q9" value="2" required> Ajoute une
+            ombre</label><label><input type="radio" name="q9" value="3" required> Rend le texte gras</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>11. Quel symbole sélectionne une classe en CSS ?</legend><label><input type="radio" name="q10"
+              value="0" required> #</label><label><input type="radio" name="q10" value="1" required>
+            .</label><label><input type="radio" name="q10" value="2" required> *</label><label><input type="radio"
+              name="q10" value="3" required> &amp;</label>
+        </fieldset>
+        <fieldset class="question">
+          <legend>12. Quel événement se déclenche au clic sur un bouton ?</legend><label><input type="radio" name="q11"
+              value="0" required> onhover</label><label><input type="radio" name="q11" value="1" required>
+            onchange</label><label><input type="radio" name="q11" value="2" required> onclick</label><label><input
+              type="radio" name="q11" value="3" required> onload</label>
+        </fieldset>
+        <p><button class="btn" type="submit">Valider mes réponses</button> <button class="btn btn-ghost" type="reset"
+            id="reset-btn">Recommencer</button></p>
+      </form>
+      <section id="result" class="result" aria-live="polite" hidden></section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Amina BENAMAR · Mini-projet Programmation Web I · 1re année GI · IIT</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+
+</html>

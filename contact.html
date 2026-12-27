@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Amina BENAMAR</title>
+  <meta name="description"
+    content="Site web personnel de Amina BENAMAR, étudiant en 1re année Génie Informatique à l'IIT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Amina BENAMAR</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav aria-label="Navigation principale">
+      <ul id="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="stages.html">Stages</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="matieres.html">Matières & projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="temoignage.html">Témoignage IIT</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-head">
+      <h1>Me contacter</h1>
+      <p>Écrivez-moi : le message s'ouvrira dans votre application de messagerie.</p>
+    </section>
+    <section class="card-section">
+      <article>
+        <h2>Coordonnées</h2>
+        <ul>
+          <li>E-mail : aminabenamar300@gmail.com</li>
+          <li>Téléphone : +216 28 205 333</li>
+          <li>Adresse : Route Lafrane km 3, Sfax, Tunisie</li>
+        </ul>
+      </article>
+    </section>
+    <section class="card-section">
+      <h2>Envoyer un message</h2>
+      <form id="contact-form" novalidate>
+        <label for="nom">Nom</label><input id="nom" name="nom" type="text" required autocomplete="name">
+        <label for="email">Votre e-mail</label><input id="email" name="email" type="email" required
+          autocomplete="email">
+        <label for="sujet">Sujet</label><input id="sujet" name="sujet" type="text" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea>
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <button class="btn" type="submit">Envoyer le message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 Amina BENAMAR · Mini-projet Programmation Web I · 1re année GI · IIT</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>
